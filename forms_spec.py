@@ -19,7 +19,7 @@ FORMS = {
         "notice": "Life Builders mentorship is not counseling or therapy. If you are in crisis, call or text 988 (Suicide &amp; Crisis Lifeline).",
         "submit": "Submit application",
         "done_title": "Application received.",
-        "done_text": "Thank you for applying. Our team reads every application and will follow up with you personally.",
+        "done_text": "Thank you for applying. Our team reads every application and will follow up with you personally within 3 to 5 business days.",
         "items": [
             (6, 0, 0, "About you", []),
             (0, 489131209, 1, "Full name", []),
@@ -170,6 +170,6 @@ def render(key):
     parts.append('<p class="form-required-note"><span class="req">*</span> Required</p>')
     parts.append('</form>')
     parts.append(f'<div class="form-done" hidden tabindex="-1"><h3>{_e(f["done_title"])}</h3><p>{_e(f["done_text"])}</p></div>')
-    parts.append(f'<p class="fineprint center">Trouble with this form? <a href="{GF_VIEW.format(f["id"])}" target="_blank" rel="noopener">Use our backup form</a>.</p>')
+    parts.append(f'<p class="fineprint center">We never sell or share your information. <a href="/privacy/">Privacy</a> · Trouble with this form? <a href="{GF_VIEW.format(f["id"])}" target="_blank" rel="noopener">Use our backup form</a>.</p>')
     parts.append('</div>')
     return "\n".join(parts)

@@ -65,6 +65,7 @@ def page(path, title, description, body, active, head_extra=""):
         <li><a href="{root}story/">Share Your Story</a></li>
         <li><a href="{root}give/">Give</a></li>
         <li><a href="{root}contact/">Contact</a></li>
+        <li><a href="{root}privacy/">Privacy</a></li>
       </ul>
     </div>
     <div>
@@ -478,6 +479,49 @@ CONTACT = """
 </section>
 """
 
+PRIVACY = """
+<section class="page-hero">
+  <div class="wrap narrow">
+    <p class="eyebrow light">Privacy</p>
+    <h1>Your information stays with us.</h1>
+    <p class="hero-lede">What we collect, why we collect it, and what we will never do with it.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap narrow prose">
+    <h2>Who we are</h2>
+    <p>Life Builders is a ministry of Preston Woody Foundation Corporation, a 501(c)(3) public charity based in Fort Worth, Texas.</p>
+
+    <h2>What we collect</h2>
+    <p>Only what you choose to tell us in our forms: your name, email, phone, city and your answers. That includes the mentorship application, the Share Your Story form and the contact form.</p>
+    <p>Gifts are processed by GiveButter. We receive your name, email and gift details so we can thank you and send your receipt. We never see your card or bank numbers.</p>
+
+    <h2>How we use it</h2>
+    <ul>
+      <li>To review your mentorship application, follow up with you and match you with a mentor.</li>
+      <li>To read and respond to your story or message.</li>
+      <li>To send receipts and occasional updates to donors. You can unsubscribe at any time.</li>
+    </ul>
+    <p>Your story is never shared publicly without your separate permission.</p>
+
+    <h2>Who sees it</h2>
+    <p>Only the Life Builders team and, if you join mentorship, the mentor you are matched with. Your answers are stored securely in Google Workspace. <strong>We never sell, rent or trade your information.</strong></p>
+
+    <h2>Cookies</h2>
+    <p>This site does not use advertising or tracking cookies. The giving form on our Give page is provided by GiveButter, which may use cookies to process your gift.</p>
+
+    <h2>Your choices</h2>
+    <p>You can ask us to see, correct or delete your information at any time. <a href="{root}contact/">Send us a message</a> and we will take care of it.</p>
+
+    <h2>Important</h2>
+    <p>Mentorship is for men 18 and older. Life Builders mentorship is not counseling or therapy. If you are in crisis, call or text 988 (Suicide &amp; Crisis Lifeline).</p>
+
+    <p class="fineprint">Last updated November 30, 2026.</p>
+  </div>
+</section>
+"""
+
 page("", "Life Builders | Build the man. Strengthen the family. Change the legacy.",
      "Life Builders helps men root their lives in Scripture, find a mentor, and lead their families well, and removes the cost barrier so any man can start.", HOME, "")
 page("about/", "Our Story | Life Builders", "The story behind Life Builders and its founder, Preston Woody.", ABOUT, "about/")
@@ -485,6 +529,11 @@ page("mentorship/", "Mentorship | Life Builders", "A free, sponsored 30-day virt
 page("story/", "Share Your Story | Life Builders", "Has The Standard podcast helped you? Share your story with Life Builders.", STORY, "story/")
 page("contact/", "Contact | Life Builders", "Send Life Builders a message.", CONTACT, "contact/")
 page("give/", "Give | Life Builders", "Support Life Builders with a one-time, monthly or founding partner gift.", GIVE, "give/", head_extra=GIVEBUTTER_LIB)
+page("privacy/", "Privacy | Life Builders", "How Life Builders collects, uses and protects your information.", PRIVACY, "privacy/")
 (SITE / "CNAME").write_text("lifebuilders.net\n")
 (SITE / ".nojekyll").write_text("")
+_pages = ["", "about/", "mentorship/", "story/", "give/", "contact/", "privacy/"]
+(SITE / "robots.txt").write_text("User-agent: *\nAllow: /\n\nSitemap: https://lifebuilders.net/sitemap.xml\n")
+(SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + "".join(f"  <url><loc>https://lifebuilders.net/{p}</loc></url>\n" for p in _pages) + "</urlset>\n")
 print("built")

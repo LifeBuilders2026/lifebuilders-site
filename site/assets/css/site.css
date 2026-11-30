@@ -250,3 +250,4 @@ html { scroll-behavior: smooth; }
   .standard-cover img { max-width: 320px; }
 }
 .band.navy.band-photo { background: linear-gradient(90deg, rgba(18,24,38,.95) 0%, rgba(18,24,38,.85) 55%, rgba(18,24,38,.55) 100%), var(--photo) right 30% / cover no-repeat; }
+.prose h2 { font-size: 1.45rem; margin: 1.6em 0 .4em; }
