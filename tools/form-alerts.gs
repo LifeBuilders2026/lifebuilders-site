@@ -17,10 +17,10 @@
 
 const RESPONSES_SHEET_ID = '1nlsSmdbaB8SmuCbhZr-tLfEhmiu52IHLiTV5cXkohPc';
 
-// Testing mode: Tom only. Add 'preston@saintscrown.com' back after testing,
-// then run setupLifeBuildersAlerts again.
+// Live (Nov 30, 2026): alerts go to Tom and Preston.
 const RECIPIENTS = [
   'connect@tombrittingham.com',
+  'preston@saintscrown.com',
 ];
 
 // Tab name in the response sheet -> subject line prefix.
