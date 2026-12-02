@@ -15,11 +15,11 @@ OTHER = "__other__"
 FORMS = {
     "mentor": {
         "id": "1FAIpQLSdecv6O4qvhO327ga7zbDR93pkgMOqBBIhntdF6pSUaMI-jIQ",
-        "intro": "A free, 30-day virtual mentorship for men 18 and older. It takes about 10 minutes, and our team reads every application and follows up personally.",
+        "intro": "A free, 30-day virtual mentorship for men 18 and older. It takes about 10 minutes, and our team reads every application and follows up personally. Every complete application through Jan 31, 2027 is entered to win a free 30-minute coaching session with Preston Woody. <a href=\"#drawing-rules\">Rules</a>.",
         "notice": "Life Builders mentorship is not counseling or therapy. If you are in crisis, call or text 988 (Suicide &amp; Crisis Lifeline).",
         "submit": "Submit application",
         "done_title": "Application received.",
-        "done_text": "Thank you for applying. Our team reads every application and will follow up with you personally within 3 to 5 business days.",
+        "done_text": "Thank you for applying. Our team reads every application and will follow up with you personally within 3 to 5 business days. You're also entered in the drawing for a free coaching session with Preston.",
         "items": [
             (6, 0, 0, "About you", []),
             (0, 489131209, 1, "Full name", []),
@@ -57,7 +57,7 @@ FORMS = {
             (1, 1326136451, 1, "Where were you when you started listening? What were you facing?", []),
             (1, 862953205, 1, "What message, idea or moment made a difference?", []),
             (1, 1800407841, 1, "What's different now in you, your marriage, your family or your work?", []),
-            (2, 1363922213, 1, "May we share your story publicly?", ["Yes, with my first name", "Yes, but keep it anonymous", "No, keep it private"]),
+            (2, 1363922213, 1, "May we share your story to encourage other men?", ["Yes, with my first name", "Yes, but keep my name private", "No, keep my story private"]),
             (2, 1911279626, 1, "May we contact you to follow up?", ["Yes", "No"]),
         ],
     },

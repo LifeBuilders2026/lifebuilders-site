@@ -280,6 +280,7 @@ MENTORSHIP = """
     <h1>You weren't meant to build alone.</h1>
     <p class="hero-lede">A 30-day mentorship that pairs you with a trained mentor who walks beside you, calls out what's possible, and helps you lead yourself and your family well.</p>
     <div class="actions"><a class="btn btn-gold" href="#apply">Apply now</a></div>
+    <p class="hero-note">Apply by Jan 31, 2027 and you're entered to win a free 30-minute coaching session with Preston Woody. <a href="#drawing-rules">Rules</a></p>
   </div>
 </section>
 
@@ -345,6 +346,11 @@ MENTORSHIP = """
     <h2 class="center">Start your application</h2>
     @@FORM_mentor@@
     <p class="fineprint center">Questions first? <a href="{root}contact/">Send us a message</a>.</p>
+    <div class="drawing-rules" id="drawing-rules">
+      <h3>Drawing rules</h3>
+      <p>No donation or purchase is necessary to enter or win. Open to men 18 and older who live in the United States. To enter, submit a complete mentorship application between Dec 2, 2026 and Jan 31, 2027 at 11:59 pm Central. One entry per person. Every complete application counts, whether or not it is approved.</p>
+      <p>One winner is drawn at random from all entries and told by email by Feb 7, 2027. If the winner doesn't reply within 14 days, we may draw another. The prize is one free 30-minute virtual coaching session with Preston Woody. It carries no obligation to buy anything and can't be exchanged for cash. Odds depend on the number of entries. Sponsored by Life Builders, a ministry of Preston Woody Foundation Corporation. Void where prohibited.</p>
+    </div>
   </div>
 </section>
 """
