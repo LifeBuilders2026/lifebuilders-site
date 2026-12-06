@@ -87,18 +87,35 @@ def page(path, title, description, body, active, head_extra=""):
 
 
 PATHWAY = """
+<section class="section alt" id="pathway">
+  <div class="wrap">
+    <p class="eyebrow center">What your gift builds</p>
+    <h2 class="center">From reach to generational impact</h2>
+    <p class="lede center narrow">One connected pathway. A message reaches a man. Truth roots him. Your gift opens the door. A mentor equips him. His family, and the generations after him, feel the difference.</p>
+    <ol class="pathway">
+      <li><span class="num">1</span><p class="eyebrow">Reach</p><p class="big">The Standard</p><p>A weekly podcast that gives men language for the drift and points them to a next step.</p></li>
+      <li><span class="num">2</span><p class="eyebrow">Root</p><p class="big">Bible plan</p><p>A daily rhythm of 10 to 15 minutes in Scripture, so truth moves into everyday life.</p></li>
+      <li><span class="num">3</span><p class="eyebrow">Open access</p><p class="big">Free mentorship</p><p>Partner gifts cover each man's 30 days, so cost never keeps him stuck.</p></li>
+      <li><span class="num">4</span><p class="eyebrow">Equip</p><p class="big">Trained mentors</p><p>A mentor walks beside him, calls out the gold and builds a written plan with him.</p></li>
+      <li><span class="num">5</span><p class="eyebrow">Multiply</p><p class="big">Generations</p><p>Stronger men strengthen marriages, children, churches and communities, and some go on to mentor the next man.</p></li>
+    </ol>
+  </div>
+</section>
+"""
+
+PATHWAY_SIMPLE = """
 <section class="section">
   <div class="wrap">
     <p class="eyebrow center">One connected pathway</p>
     <h2 class="center">From reach to generational impact</h2>
-    <p class="lede center narrow">A message reaches a man. Truth roots him. A mentor equips him. His family is strengthened.</p>
-    <ol class="pathway">
-      <li><span class="num">1</span><p class="eyebrow">Reach</p><p class="big">The Standard</p><p>a podcast that gives men language for the drift</p></li>
-      <li><span class="num">2</span><p class="eyebrow">Root</p><p class="big">Bible plan</p><p>a custom plan to help men find truth</p></li>
-      <li><span class="num">3</span><p class="eyebrow">Open access</p><p class="big">Free mentorship</p><p>sponsored, so cost never keeps a man stuck</p></li>
-      <li><span class="num">4</span><p class="eyebrow">Equip</p><p class="big">Trained mentors</p><p>men who walk beside you and call out the gold</p></li>
-      <li><span class="num">5</span><p class="eyebrow">Multiply</p><p class="big">Generations</p><p>stronger men strengthen marriages, children, churches and communities</p></li>
+    <ol class="pathway pathway-simple">
+      <li><span class="num">1</span><p class="eyebrow">Reach</p><p class="big">The Standard</p></li>
+      <li><span class="num">2</span><p class="eyebrow">Root</p><p class="big">Bible plan</p></li>
+      <li><span class="num">3</span><p class="eyebrow">Open access</p><p class="big">Free mentorship</p></li>
+      <li><span class="num">4</span><p class="eyebrow">Equip</p><p class="big">Trained mentors</p></li>
+      <li><span class="num">5</span><p class="eyebrow">Multiply</p><p class="big">Generations</p></li>
     </ol>
+    <p class="center" style="margin-top:24px"><a class="text-link" href="{root}give/#pathway">See what your gift builds &rarr;</a></p>
   </div>
 </section>
 """
@@ -107,9 +124,9 @@ GIVE_BAND = """
 <section class="band navy band-photo" style="--photo:url('/assets/img/photos/fist.jpg')">
   <div class="wrap band-row">
     <div>
-      <p class="eyebrow light">Join the work</p>
+      <p class="eyebrow light">You see the vision</p>
       <h2>Help build the next man.</h2>
-      <p>Mentorship is free for every man we serve because partners cover the cost.</p>
+      <p>Your gift covers a man's mentorship, so cost never keeps him stuck. His family, and the generations after him, feel the difference.</p>
     </div>
     <div class="band-actions"><a class="btn btn-gold" href="{root}give/">Give</a></div>
   </div>
@@ -122,10 +139,10 @@ HOME = """
     <div class="hero-copy">
       <p class="eyebrow light">For men ready to stop drifting</p>
       <h1>Build the man. Strengthen the family. Change the legacy.</h1>
-      <p class="hero-lede">You weren't made to drift. Life Builders helps men root their lives in Scripture, walk with a mentor, and lead their families well. Mentorship is free for the men we serve.</p>
+      <p class="hero-lede">You weren't made to drift. Life Builders pairs men with a mentor and a daily Bible rhythm for 30 days, free, because partners cover the cost.</p>
       <div class="actions">
         <a class="btn btn-gold" href="{root}mentorship/">Apply for mentorship</a>
-        <a class="btn btn-outline" href="{root}story/">Share your story</a>
+        <a class="btn btn-outline" href="{root}give/">Become a partner</a>
       </div>
     </div>
   </div>
@@ -139,27 +156,54 @@ HOME = """
     </div>
     <div>
       <p>Men are increasingly isolated, lacking mentors, drifting without purpose, and struggling to lead themselves, their families and their communities. The result is fractured homes, fatherlessness, addiction, loneliness, and cycles that pass from one generation to the next.</p>
+      <p>Maybe that's you: present, but distracted. Responsible, but drifting. You love your family, but there's no one you'd call about it.</p>
       <p>Many men want help. Cost keeps them from it. Life Builders exists to change that.</p>
     </div>
   </div>
 </section>
-""" + PATHWAY + """
-<section class="section alt standard">
+
+<section class="section alt">
   <div class="wrap two-col media-row">
-    <a class="standard-cover" href="https://podcasts.apple.com/podcast/id6783501774" target="_blank" rel="noopener"><img src="{root}assets/img/photos/the-standard.jpg" alt="The Standard with Preston Woody podcast cover" width="450" height="450" loading="lazy"></a>
+    <img class="section-photo guide-photo" src="{root}assets/img/photos/preston-saints.jpg" alt="Preston Woody, founder of Life Builders" loading="lazy">
     <div>
-      <p class="eyebrow">The Standard with Preston Woody</p>
-      <h2>Where it starts for most men.</h2>
-      <p>The Standard is a weekly podcast that asks the questions most men never get asked. Preston sits down with leaders, entrepreneurs and builders for honest conversations about faith, marriage, work, purpose and the discipline it takes to grow.</p>
-      <p>It's the front door to Life Builders. A man hears something that names what he's been carrying. Then he has somewhere to take it: a daily Bible rhythm, and a mentor who walks the road with him.</p>
-      <div class="actions">
-        <a class="btn btn-navy" href="https://podcasts.apple.com/podcast/id6783501774" target="_blank" rel="noopener">Listen to The Standard</a>
-        <a class="btn btn-ghost-navy" href="{root}story/">Has it helped you? Tell us</a>
-      </div>
+      <p class="eyebrow">Why Life Builders</p>
+      <h2>We've walked this road. We'll walk it with you.</h2>
+      <blockquote class="guide-quote">"Transformation begins with information, but takes root when a man has another man who can call out the gold nobody else sees."<cite>Preston Woody, Founder</cite></blockquote>
+      <p>Preston has read the Bible ten times in ten years and has coached men since 2020. Every mentor is trained to walk with men. Life Builders is a 501(c)(3) ministry, and every gift is managed with integrity.</p>
+      <a class="text-link" href="{root}about/">Read the founder's story &rarr;</a>
     </div>
   </div>
 </section>
-""" + """
+
+<section class="section">
+  <div class="wrap">
+    <p class="eyebrow center">Two ways to step in</p>
+    <h2 class="center">Every man we build takes courage and a partner.</h2>
+    <div class="two-paths">
+      <article class="path-card">
+        <p class="eyebrow">If you're ready to stop drifting</p>
+        <h3>Three steps. Thirty days.</h3>
+        <ol>
+          <li><b>Apply.</b> Tell us where you are. It takes about ten minutes, and it's free.</li>
+          <li><b>Meet your mentor.</b> Build a 30-day plan together, with a short daily Bible reading.</li>
+          <li><b>Lead your family.</b> Show up present, rooted and clear on where you're going.</li>
+        </ol>
+        <a class="btn btn-gold" href="{root}mentorship/">Apply for mentorship</a>
+      </article>
+      <article class="path-card">
+        <p class="eyebrow">If you see the vision</p>
+        <h3>Three steps. One man changed.</h3>
+        <ol>
+          <li><b>Give.</b> Once or monthly, online, by check, or from stock or an IRA.</li>
+          <li><b>We match a man with a mentor.</b> Your gift covers his 30 days, so cost never keeps him stuck.</li>
+          <li><b>See what you built.</b> Updates show you the men, families and stories your giving made possible.</li>
+        </ol>
+        <a class="btn btn-navy" href="{root}give/">Become a partner</a>
+      </article>
+    </div>
+  </div>
+</section>
+""" + PATHWAY_SIMPLE + """
 <section class="section alt">
   <div class="wrap">
     <p class="eyebrow center">What we do</p>
@@ -203,17 +247,24 @@ HOME = """
       <li><p class="eyebrow">4 &middot; Accesses</p><h3>A path forward</h3><p>A scholarship removes the financial barrier. A mentor walks beside him.</p></li>
       <li><p class="eyebrow">5 &middot; Transforms</p><h3>Becomes a leader</h3><p>Faith and discipline deepen. His family sees the change.</p></li>
     </ol>
+    <p class="lede center narrow" style="margin-top:28px">Every Daniel takes two people: a man with the courage to apply, and a partner who sees what he could become and covers the cost.</p>
     <p class="fineprint center">Daniel is an illustration. Your story can follow the same path.</p>
   </div>
 </section>
 
-<section class="section quote-section">
-  <div class="wrap narrow">
-    <blockquote>
-      <p>"Transformation begins with information, but takes root when a man has another man who can call out the gold nobody else sees."</p>
-      <cite>Preston Woody, Founder</cite>
-    </blockquote>
-    <p class="center"><a class="text-link" href="{root}about/">Read the founder's story &rarr;</a></p>
+<section class="section alt standard">
+  <div class="wrap two-col media-row">
+    <a class="standard-cover" href="https://podcasts.apple.com/podcast/id6783501774" target="_blank" rel="noopener"><img src="{root}assets/img/photos/the-standard.jpg" alt="The Standard with Preston Woody podcast cover" width="450" height="450" loading="lazy"></a>
+    <div>
+      <p class="eyebrow">Not ready to apply? Start here</p>
+      <h2>Where it starts for most men.</h2>
+      <p>The Standard is a weekly podcast that asks the questions most men never get asked. Preston sits down with leaders, entrepreneurs and builders for honest conversations about faith, marriage, work, purpose and the discipline it takes to grow.</p>
+      <p>It's the front door to Life Builders. A man hears something that names what he's been carrying. Then he has somewhere to take it: a daily Bible rhythm, and a mentor who walks the road with him.</p>
+      <div class="actions">
+        <a class="btn btn-navy" href="https://podcasts.apple.com/podcast/id6783501774" target="_blank" rel="noopener">Listen to The Standard</a>
+        <a class="btn btn-ghost-navy" href="{root}story/">Has it helped you? Tell us</a>
+      </div>
+    </div>
   </div>
 </section>
 """ + GIVE_BAND
@@ -304,6 +355,7 @@ MENTORSHIP = """
     <div>
       <p>Husbands, fathers and leaders who are present but distracted, responsible but drifting, and ready for change but unsure where to begin.</p>
       <p>You don't need to have it figured out. You need to be honest about where you are and willing to do the work.</p>
+      <p><b>This is Bible-based mentorship.</b> You don't have to call yourself a Christian to apply. You do need to be willing to read Scripture each day and talk about it with your mentor.</p>
     </div>
   </div>
 </section>
@@ -413,7 +465,7 @@ GIVE = f"""
     <div class="actions"><a class="btn btn-gold" href="#give-now">Give now</a></div>
   </div>
 </section>
-
+""" + PATHWAY + f"""
 <section class="section" id="give-now">
   <div class="wrap narrow">
     <p class="eyebrow center">Give now</p>

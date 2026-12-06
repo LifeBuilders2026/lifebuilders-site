@@ -258,3 +258,21 @@ html { scroll-behavior: smooth; }
 .drawing-rules { margin-top: 2.2rem; padding-top: 1.2rem; border-top: 1px solid rgba(0,0,0,.1); font-size: .82rem; color: #5b5b5b; }
 .drawing-rules h3 { font-size: .95rem; margin: 0 0 .5rem; }
 .drawing-rules p { margin: 0 0 .6rem; }
+
+/* Two heroes home page (Dec 6, 2026) */
+.guide-photo { max-height: 460px; object-fit: cover; }
+.guide-quote { margin: 0 0 1rem; padding-left: 1rem; border-left: 3px solid var(--gold, #C7AE7F); font-style: italic; text-align: left; }
+.guide-quote cite { display: block; margin-top: .4rem; font-style: normal; font-size: .9rem; color: var(--muted, #6b6b6b); }
+.two-paths { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 32px; }
+.path-card { background: #fff; border: 1px solid rgba(0,0,0,.08); border-radius: var(--radius, 14px); padding: 30px; box-shadow: 0 6px 24px rgba(28,35,64,.07); }
+.path-card h3 { font-size: 1.45rem; margin: .2em 0 .8em; }
+.path-card ol { padding-left: 1.2em; margin: 0 0 1.4em; line-height: 1.6; }
+.pathway-simple li { padding: 22px 14px 18px; }
+.pathway-simple .big { font-size: 1.25rem; margin: 0; }
+@media (max-width: 760px) { .two-paths { grid-template-columns: 1fr; } }
+@media (max-width: 760px) {
+  .pathway.pathway-simple { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .pathway.pathway-simple li { padding: 14px 10px; }
+  .pathway.pathway-simple li:last-child { grid-column: 1 / -1; }
+  .pathway-simple .num { width: 30px; height: 30px; font-size: .9rem; }
+}
