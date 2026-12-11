@@ -363,11 +363,11 @@ MENTORSHIP = """
 <section class="section saints">
   <div class="wrap two-col media-row">
     <div>
-      <p class="eyebrow">Backed by Saints Crown</p>
+      <p class="eyebrow">Mentors from the Saints Crown community</p>
       <h2>You get a brotherhood, not just a mentor.</h2>
     </div>
     <div>
-      <p>Life Builders mentorship is backed by Saints Crown, a faith-based coaching community where men find brotherhood and experience breakthroughs. Your 30 days are led by a mentor from that community, built on three pillars: Faith, Family and Fitness.</p>
+      <p>Your mentor comes from Saints Crown, a faith-based coaching community where men find brotherhood and experience breakthroughs. Your 30 days are built on three pillars: Faith, Family and Fitness.</p>
       <p><a class="text-link" href="https://saintscrown.com" target="_blank" rel="noopener">Learn about Saints Crown &rarr;</a></p>
     </div>
   </div>
