@@ -276,3 +276,13 @@ html { scroll-behavior: smooth; }
   .pathway.pathway-simple li:last-child { grid-column: 1 / -1; }
   .pathway-simple .num { width: 30px; height: 30px; font-size: .9rem; }
 }
+
+/* Brady Rector testimonial (Dec 11, 2026) */
+.testimonial { max-width: 760px; margin: 48px auto 0; padding: 32px 36px; background: #fff; border-left: 4px solid var(--gold, #C7AE7F); border-radius: var(--radius, 14px); box-shadow: 0 6px 24px rgba(28,35,64,.07); }
+.testimonial blockquote { margin: 0 0 1rem; }
+.testimonial blockquote p { font-size: 1.08rem; line-height: 1.65; font-style: italic; margin: 0 0 .8rem; }
+.testimonial figcaption { font-size: .92rem; color: var(--muted, #6b6b6b); }
+.guide-proof { font-style: italic; border-top: 1px solid rgba(0,0,0,.08); padding-top: .8rem; }
+.guide-proof span { display: block; font-style: normal; font-size: .85rem; color: var(--muted, #6b6b6b); margin-top: .2rem; }
+@media (max-width: 760px) { .testimonial { padding: 24px 20px; } }
+.testimonial blockquote p, .testimonial figcaption { text-align: left; }

@@ -170,6 +170,7 @@ HOME = """
       <h2>We've walked this road. We'll walk it with you.</h2>
       <blockquote class="guide-quote">"Transformation begins with information, but takes root when a man has another man who can call out the gold nobody else sees."<cite>Preston Woody, Founder</cite></blockquote>
       <p>Preston has read the Bible ten times in ten years and has coached men since 2020. Every mentor is trained to walk with men. Life Builders is a 501(c)(3) ministry, and every gift is managed with integrity.</p>
+      <p class="guide-proof">"He's direct, he's honest, and he cares enough to hold you to a higher standard." <span>Brady Rector, pastor and professor</span></p>
       <a class="text-link" href="{root}about/">Read the founder's story &rarr;</a>
     </div>
   </div>
@@ -389,6 +390,14 @@ MENTORSHIP = """
       <li><span class="num">3</span><h3>Match</h3><p>Approved men are matched with a trained mentor.</p></li>
       <li><span class="num">4</span><h3>Meet</h3><p>Your first virtual meeting sets your 30-day plan.</p></li>
     </ol>
+    <figure class="testimonial">
+      <p class="eyebrow">What coaching can do</p>
+      <blockquote>
+        <p>"Before I started working with Preston, I had just suddenly lost my job. I was stuck in my own head, overwhelmed by too many options and no clear direction. Within just a few conversations, Preston helped me strip away the distractions, narrow down my options, and build a concrete roadmap with real deadlines to pivot into a new field."</p>
+        <p>"Since working with him, I'm way more grounded and clear on my calling and where I'm headed. I've got the confidence to take real risks, and I'm not trying to carry it all alone."</p>
+      </blockquote>
+      <figcaption><b>Brady Rector</b>, pastor, church leader and professor, coached by Life Builders founder Preston Woody</figcaption>
+    </figure>
   </div>
 </section>
 
