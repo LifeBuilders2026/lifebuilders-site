@@ -78,6 +78,7 @@ def page(path, title, description, body, active, head_extra=""):
     <p>&copy; 2026 Preston Woody Foundation Corporation. Build the man. Strengthen the family. Change the legacy.</p>
   </div>
 </footer>
+<script>document.querySelectorAll('[data-until]').forEach(function(e){{if(new Date()>=new Date(e.dataset.until+'T00:00:00-06:00'))e.remove();}});</script>
 </body>
 </html>
 """
@@ -127,6 +128,7 @@ GIVE_BAND = """
       <p class="eyebrow light">You see the vision</p>
       <h2>Help build the next man.</h2>
       <p>Your gift covers a man's mentorship, so cost never keeps him stuck. His family, and the generations after him, feel the difference.</p>
+      <p class="yearend-note" data-until="2027-01-01">Give by Dec 31 for your gift to count toward 2026 taxes.</p>
     </div>
     <div class="band-actions"><a class="btn btn-gold" href="{root}give/">Give</a></div>
   </div>
@@ -244,8 +246,8 @@ HOME = """
     <ol class="journey">
       <li><p class="eyebrow">1 &middot; Hears</p><h3>The message</h3><p>The Standard gives language to his drift. "I don't have to stay here."</p></li>
       <li><p class="eyebrow">2 &middot; Roots</p><h3>In truth</h3><p>The Bible plan moves truth into his daily rhythm.</p></li>
-      <li><p class="eyebrow">3 &middot; Responds</p><h3>Takes ownership</h3><p>He completes an assessment, then applies for mentorship.</p></li>
-      <li><p class="eyebrow">4 &middot; Accesses</p><h3>A path forward</h3><p>A scholarship removes the financial barrier. A mentor walks beside him.</p></li>
+      <li><p class="eyebrow">3 &middot; Responds</p><h3>Takes ownership</h3><p>He applies for mentorship.</p></li>
+      <li><p class="eyebrow">4 &middot; Accesses</p><h3>A path forward</h3><p>Partners cover his 30 days. A mentor walks beside him.</p></li>
       <li><p class="eyebrow">5 &middot; Transforms</p><h3>Becomes a leader</h3><p>Faith and discipline deepen. His family sees the change.</p></li>
     </ol>
     <p class="lede center narrow" style="margin-top:28px">Every Daniel takes two people: a man with the courage to apply, and a partner who sees what he could become and covers the cost.</p>
@@ -261,8 +263,10 @@ HOME = """
       <h2>Where it starts for most men.</h2>
       <p>The Standard is a weekly podcast that asks the questions most men never get asked. Preston sits down with leaders, entrepreneurs and builders for honest conversations about faith, marriage, work, purpose and the discipline it takes to grow.</p>
       <p>It's the front door to Life Builders. A man hears something that names what he's been carrying. Then he has somewhere to take it: a daily Bible rhythm, and a mentor who walks the road with him.</p>
+      <p class="episode-pick"><span class="eyebrow">Featured episode</span>Episode 13: This Doctor Rewired His Mind to Delete Insecurity, with Dr. Alan Pickering</p>
       <div class="actions">
-        <a class="btn btn-navy" href="https://podcasts.apple.com/podcast/id6783501774" target="_blank" rel="noopener">Listen to The Standard</a>
+        <a class="btn btn-navy" href="https://podcasts.apple.com/us/podcast/13-this-doctor-rewired-his-mind-to-delete-insecurity/id6783501774?i=1000806261002" target="_blank" rel="noopener">Listen on Apple Podcasts</a>
+        <a class="btn btn-navy" href="https://open.spotify.com/episode/4nWbvzISINAYphRMboVesP" target="_blank" rel="noopener">Listen on Spotify</a>
         <a class="btn btn-ghost-navy" href="{root}story/">Has it helped you? Tell us</a>
       </div>
     </div>
@@ -390,6 +394,7 @@ MENTORSHIP = """
       <li><span class="num">3</span><h3>Match</h3><p>Approved men are matched with a trained mentor.</p></li>
       <li><span class="num">4</span><h3>Meet</h3><p>Your first virtual meeting sets your 30-day plan.</p></li>
     </ol>
+    <p class="after-30"><b>After your 30 days:</b> you keep your written plan, and your mentor walks you through free next steps to keep growing.</p>
     <figure class="testimonial has-video">
       <video class="testimonial-video" controls playsinline preload="none" poster="../assets/video/brady-rector-poster.jpg" aria-label="Brady Rector shares his story">
         <source src="../assets/video/brady-rector.mp4" type="video/mp4">
@@ -485,6 +490,7 @@ GIVE = f"""
     <p class="eyebrow center">Give now</p>
     <h2 class="center">Give securely, right here</h2>
     <p class="lede center">Choose one-time or monthly. Every gift is tax-deductible and receipted by email.</p>
+    <p class="yearend-callout" data-until="2027-01-01"><b>Year-end giving:</b> online gifts made by Dec 31 count toward your 2026 taxes. Mailing a check? Make sure it's postmarked by Dec 31.</p>
     <div class="give-embed">{GIVEBUTTER_FORM}</div>
     <p class="fineprint center">Trouble loading the form? <a href="{GIVE_URL}" target="_blank" rel="noopener">Give on our secure GiveButter page</a>.</p>
   </div>

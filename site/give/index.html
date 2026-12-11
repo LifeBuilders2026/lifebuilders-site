@@ -55,6 +55,7 @@
     <p class="eyebrow center">Give now</p>
     <h2 class="center">Give securely, right here</h2>
     <p class="lede center">Choose one-time or monthly. Every gift is tax-deductible and receipted by email.</p>
+    <p class="yearend-callout" data-until="2027-01-01"><b>Year-end giving:</b> online gifts made by Dec 31 count toward your 2026 taxes. Mailing a check? Make sure it's postmarked by Dec 31.</p>
     <div class="give-embed"><givebutter-widget id="pdVNee"></givebutter-widget></div>
     <p class="fineprint center">Trouble loading the form? <a href="https://givebutter.com/lifebuilders-give" target="_blank" rel="noopener">Give on our secure GiveButter page</a>.</p>
   </div>
@@ -130,5 +131,6 @@
     <p>&copy; 2026 Preston Woody Foundation Corporation. Build the man. Strengthen the family. Change the legacy.</p>
   </div>
 </footer>
+<script>document.querySelectorAll('[data-until]').forEach(function(e){if(new Date()>=new Date(e.dataset.until+'T00:00:00-06:00'))e.remove();});</script>
 </body>
 </html>

@@ -85,6 +85,7 @@
       <p class="eyebrow light">You see the vision</p>
       <h2>Help build the next man.</h2>
       <p>Your gift covers a man's mentorship, so cost never keeps him stuck. His family, and the generations after him, feel the difference.</p>
+      <p class="yearend-note" data-until="2027-01-01">Give by Dec 31 for your gift to count toward 2026 taxes.</p>
     </div>
     <div class="band-actions"><a class="btn btn-gold" href="../give/">Give</a></div>
   </div>
@@ -117,5 +118,6 @@
     <p>&copy; 2026 Preston Woody Foundation Corporation. Build the man. Strengthen the family. Change the legacy.</p>
   </div>
 </footer>
+<script>document.querySelectorAll('[data-until]').forEach(function(e){if(new Date()>=new Date(e.dataset.until+'T00:00:00-06:00'))e.remove();});</script>
 </body>
 </html>

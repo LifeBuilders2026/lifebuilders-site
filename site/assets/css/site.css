@@ -289,3 +289,10 @@ html { scroll-behavior: smooth; }
 .testimonial.has-video { max-width: 980px; display: grid; grid-template-columns: 280px 1fr; gap: 36px; align-items: center; }
 .testimonial-video { width: 100%; aspect-ratio: 9 / 16; border-radius: 12px; background: #1B2A44; object-fit: cover; }
 @media (max-width: 760px) { .testimonial.has-video { grid-template-columns: 1fr; gap: 20px; } .testimonial-video { max-width: 300px; margin: 0 auto; display: block; } }
+
+/* Dec 11, 2026: year-end note, after-30 line, featured episode */
+.yearend-note { margin-top: .6rem; font-weight: 600; color: var(--gold, #C7AE7F); }
+.yearend-callout { max-width: 620px; margin: 0 auto 1.5rem; padding: 12px 18px; background: #F3EEE5; border-left: 4px solid var(--gold, #C7AE7F); border-radius: 8px; text-align: left; font-size: .98rem; }
+.after-30 { max-width: 760px; margin: 32px auto 0; text-align: center; font-size: 1.05rem; }
+.episode-pick { margin: 1rem 0 .4rem; font-weight: 600; }
+.episode-pick .eyebrow { display: block; margin-bottom: .25rem; }
