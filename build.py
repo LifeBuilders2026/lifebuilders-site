@@ -390,13 +390,18 @@ MENTORSHIP = """
       <li><span class="num">3</span><h3>Match</h3><p>Approved men are matched with a trained mentor.</p></li>
       <li><span class="num">4</span><h3>Meet</h3><p>Your first virtual meeting sets your 30-day plan.</p></li>
     </ol>
-    <figure class="testimonial">
+    <figure class="testimonial has-video">
+      <video class="testimonial-video" controls playsinline preload="none" poster="../assets/video/brady-rector-poster.jpg" aria-label="Brady Rector shares his story">
+        <source src="../assets/video/brady-rector.mp4" type="video/mp4">
+      </video>
+      <div class="testimonial-body">
       <p class="eyebrow">What coaching can do</p>
       <blockquote>
         <p>"Before I started working with Preston, I had just suddenly lost my job. I was stuck in my own head, overwhelmed by too many options and no clear direction. Within just a few conversations, Preston helped me strip away the distractions, narrow down my options, and build a concrete roadmap with real deadlines to pivot into a new field."</p>
         <p>"Since working with him, I'm way more grounded and clear on my calling and where I'm headed. I've got the confidence to take real risks, and I'm not trying to carry it all alone."</p>
       </blockquote>
       <figcaption><b>Brady Rector</b>, pastor, church leader and professor, coached by Life Builders founder Preston Woody</figcaption>
+      </div>
     </figure>
   </div>
 </section>
